@@ -1,0 +1,26 @@
+For windows users:
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Download language model
+python -m spacy download en_core_web_sm
+
+For Mc/Linux users:
+# Create virtual environment
+python3 -m venv venv
+
+# Activate virtual environment
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Download language model
+python -m spacy download en_core_web_sm
+

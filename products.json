@@ -1,0 +1,36 @@
+{
+  "products": {
+    "fruits": {
+      "shelf": "A1",
+      "items": ["apple", "banana", "orange", "grape", "mango", "pineapple"]
+    },
+    "vegetables": {
+      "shelf": "A2", 
+      "items": ["carrot", "broccoli", "tomato", "potato", "onion", "lettuce", "spinach"]
+    },
+    "dairy": {
+      "shelf": "B1",
+      "items": ["milk", "cheese", "butter", "yogurt", "yoghurt","ice cream"]
+    },
+    "meat": {
+      "shelf": "B2",
+      "items": ["chicken", "beef", "pork", "fish", "salmon", "tuna", "lamb"]
+    },
+    "bakery": {
+      "shelf": "C1",
+      "items": ["bread", "biscuit", "cookies", "cake", "pastry", "croissant", "bagel"]
+    },
+    "beverages": {
+      "shelf": "C2",
+      "items": ["water", "juice", "soda", "coffee", "tea", "energy drink", "soft drink"]
+    },
+    "cleaning": {
+      "shelf": "D1",
+      "items": ["detergent", "soap", "shampoo", "toothpaste", "tissue", "toilet paper"]
+    },
+    "snacks": {
+      "shelf": "D2",
+      "items": ["chips", "chocolate", "nut", "candy", "cracker", "popcorn"]
+    }
+  }
+}
